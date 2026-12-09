@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "vscale-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiToken",
+        "valueType": "secret",
+        "labelKey": "plugin.vscale-dns.access.apiToken",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

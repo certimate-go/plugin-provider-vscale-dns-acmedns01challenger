@@ -1,0 +1,6 @@
+{
+  "plugin.vscale-dns.name": "Vscale",
+  "plugin.vscale-dns.description": "ACME DNS-01 via Vscale.",
+  "plugin.vscale-dns.access.apiToken": "API token",
+  "plugin.vscale-dns.config.httpTimeout": "API request timeout in seconds"
+}

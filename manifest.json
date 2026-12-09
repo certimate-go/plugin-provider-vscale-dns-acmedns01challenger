@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "vscale-dns",
+  "access_provider_type": "vscale-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "vscale-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.vscale-dns.name",
+  "description": "ACME DNS-01 via Vscale."
+}

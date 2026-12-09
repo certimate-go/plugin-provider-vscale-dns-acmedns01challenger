@@ -1,0 +1,6 @@
+{
+  "plugin.vscale-dns.name": "Vscale",
+  "plugin.vscale-dns.description": "通过 Vscale 完成 ACME DNS-01 验证。",
+  "plugin.vscale-dns.access.apiToken": "API 令牌",
+  "plugin.vscale-dns.config.httpTimeout": "HTTP 超时"
+}
